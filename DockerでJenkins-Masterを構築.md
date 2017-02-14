@@ -4,10 +4,10 @@
 version: '2'
 services:
   jenkins:
-    images: jenkins:2.32.2
+    image: jenkins:2.32.2
     ports:
     - "8080:8080"
     - "50000:50000"
-  volumes:
-  - /your/home:/var/jenkins_home  # pluginや設定ファイル
+    volumes:
+    - /your/home:/var/jenkins_home  # pluginや設定ファイル
 ```
