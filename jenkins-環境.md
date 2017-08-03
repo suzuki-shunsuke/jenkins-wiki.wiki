@@ -16,3 +16,9 @@
   * fabric
   * make
   * maven
+
+## ssh
+
+* jenkins-master -> jenkins-slave
+* jenkins-master -> target
+* jenkins-master -> github
