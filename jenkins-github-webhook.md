@@ -22,3 +22,8 @@ https://developer.aiming-inc.com/infra/jenkins-github-webhook-collaboration/
 1. endpointとなるスクリプトはmasterに置く
 2. payloadによってブランチをチェックアウト
 3. test, deployを実行
+
+---
+
+* tagがpushされたらデプロイ
+* tagのpushはpayload.commitsが空の配列、 payload.refが"refs/tags/*"
