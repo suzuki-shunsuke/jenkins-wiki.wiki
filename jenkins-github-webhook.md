@@ -11,3 +11,14 @@ https://developer.aiming-inc.com/infra/jenkins-github-webhook-collaboration/
 
 * ビルドのパラメータ化から文字列を選び、名前:payload、デフォルト値:none等と設定しておく
   -> $payload という変数にJSONが入るので好きにパースする
+
+## Events
+
+* PR -> test
+* Merge -> test, deploy
+
+---
+
+1. endpointとなるスクリプトはmasterに置く
+2. payloadによってブランチをチェックアウト
+3. test, deployを実行
