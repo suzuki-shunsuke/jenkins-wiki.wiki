@@ -51,3 +51,15 @@ node('slave-1') {
 * alpha
 * beta
 * prod
+
+## config
+
+```yaml
+jobs:
+ when:
+    type: merge pull request
+    froms:
+      - alpha
+      - beta
+      -
+```
