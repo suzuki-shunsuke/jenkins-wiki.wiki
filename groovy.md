@@ -23,5 +23,31 @@ node('slave-1') {
 	}
     }
 }
-
 ```
+
+## Event Type
+
+* push
+  * branch
+* push tag
+  * tag
+* open pull request
+  * pr id
+  * from
+  * to
+* update pull request
+  * pr id
+  * from
+  * to
+* merge pull request
+  * pr id
+  * from
+  * to
+
+## branch
+
+* feature
+* master
+* alpha
+* beta
+* prod
